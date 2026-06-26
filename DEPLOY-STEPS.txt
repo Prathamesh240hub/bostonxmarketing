@@ -1,0 +1,17 @@
+Hostinger Shared Hosting Static Deployment
+
+1. Open Hostinger hPanel.
+2. Go to Websites > Manage > File Manager.
+3. Open the public_html folder.
+4. Delete old website files from public_html if needed.
+5. Upload bostonx-marketing-public_html-ready.zip.
+6. Extract the ZIP inside public_html.
+7. Confirm index.html is directly inside public_html.
+8. Visit your domain.
+
+Important:
+- Do not use Hostinger Node.js / Next.js app deployment screen for this static version.
+- Do not upload the source ZIP for this static version.
+- Upload only bostonx-marketing-public_html-ready.zip.
+- The contact form uses mailto by default, so it opens the visitor's email app.
+- If you later connect an external form service, set NEXT_PUBLIC_CONTACT_FORM_ENDPOINT before building.
